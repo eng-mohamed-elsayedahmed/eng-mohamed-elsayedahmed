@@ -1,6 +1,6 @@
 ### Software Engineer, Former Accountant
 
-I build **Bonyan ERP**, a multi-tenant SaaS with 160+ company workspaces, and designed its double-entry accounting core, where **50+ automatic posting rules** turn everyday operations into journal entries. I also shipped **two production Flutter apps** (iOS and Android) for a Saudi education authority.
+I build **Bonyan ERP**, a multi-tenant SaaS with 160+ company workspaces (trials included), and designed its double-entry accounting core, where **50+ automatic posting rules** turn everyday operations into journal entries. I also shipped **two production Flutter apps** (iOS and Android) for a Saudi education authority.
 
 **Selected work**
 
